@@ -93,3 +93,11 @@
 2026-11-05 * Chase Credit Card autopay
     assets:cash:fidelity                   -122.80 USD = 607.19 USD
     equity:transfers                        122.80 USD
+
+2026-11-30 * DIVIDEND RECEIVED FIDELITY GOVERNMENT MONEY MARKET (SPAXX) (Cash)
+    assets:cash:fidelity                      1.84 USD = 609.03 USD
+    revenue:dividends:SPAXX                  -1.84 USD
+
+2026-12-07 * Chase Credit Card autopay
+    assets:cash:fidelity                   -121.94 USD = 487.09 USD
+    equity:transfers                        121.94 USD

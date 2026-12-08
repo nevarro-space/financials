@@ -37,6 +37,7 @@ AP = "liabilities:accounts-payable:namecheap"
 EXPENSE = "expenses:domains:namecheap"
 
 MONEY = r"\$([\d,]+\.\d\d)"
+DOMAIN = r"[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}"
 
 
 @dataclass
@@ -104,10 +105,13 @@ def parse_message(msg: EmailMessage) -> Order:
             qty, duration = line.rstrip(" |"), rows[i + 1].rstrip(" |")
             subtotal = money(re.search(MONEY, rows[i + 3])[1])
             name = " ".join(t.rstrip(" |") for t in title)
-            doms = [t for t in title if re.fullmatch(r"[\w.-]+\.[a-z]{2,}", t.rstrip(" |"))]
+            doms = [t for t in title if re.fullmatch(DOMAIN, t.rstrip(" |"))]
             if doms:
                 domain = doms[0].rstrip(" |")
                 name = " ".join(t.rstrip(" |") for t in title if t not in doms)
+            elif m := re.fullmatch(rf"(.+?) ({DOMAIN})", name):
+                # Action and domain on one line: "Domain Registration example.com"
+                name, domain = m[1], m[2]
             if subtotal:
                 if not domain:
                     raise ValueError(f"order {number}: charge {name!r} isn't tied to a domain")

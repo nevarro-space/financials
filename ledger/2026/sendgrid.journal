@@ -55,3 +55,8 @@
     expenses:communication:sendgrid:marketing-campaigns   15.00 USD  ; Marketing Campaigns Basic 5K, 01-Nov-2026 - 30-Nov-2026
     expenses:communication:sendgrid:essentials            19.95 USD  ; Essentials 50K, 01-Nov-2026 - 30-Nov-2026
     liabilities:accounts-payable:sendgrid                -34.95 USD
+
+2026-12-01 * SendGrid invoice INV20439297
+    expenses:communication:sendgrid:marketing-campaigns   15.00 USD  ; Marketing Campaigns Basic 5K, 01-Dec-2026 - 31-Dec-2026
+    expenses:communication:sendgrid:essentials            19.95 USD  ; Essentials 50K, 01-Dec-2026 - 31-Dec-2026
+    liabilities:accounts-payable:sendgrid                -34.95 USD

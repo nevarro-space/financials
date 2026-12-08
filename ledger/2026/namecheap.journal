@@ -8,3 +8,8 @@
     expenses:domains:namecheap:scoped-commits.org    8.98 USD  ; registration, 1 year
     expenses:domains:namecheap:scoped-commits.org    0.20 USD  ; ICANN Fee
     liabilities:accounts-payable:namecheap         -41.32 USD
+
+2026-11-30 * Namecheap order 220986498  ; transaction 268117697
+    expenses:domains:namecheap:reversibleapi.com    12.08 USD  ; registration, 1 year
+    expenses:domains:namecheap:reversibleapi.com     0.20 USD  ; ICANN Fee
+    liabilities:accounts-payable:namecheap         -12.28 USD

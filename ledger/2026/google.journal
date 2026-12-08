@@ -22,3 +22,8 @@
     expenses:communication:google-workspace   16.80 USD  ; Business Starter, 2 users, Oct 1 - Oct 31
     expenses:taxes:sales:google                0.87 USD  ; Local sales tax (5.15%)
     liabilities:accounts-payable:google      -17.67 USD
+
+2026-11-30 * Google Workspace invoice 5755297492
+    expenses:communication:google-workspace   16.80 USD  ; Business Starter, 2 users, Nov 1 - Nov 30
+    expenses:taxes:sales:google                0.87 USD  ; Local sales tax (5.15%)
+    liabilities:accounts-payable:google      -17.67 USD
