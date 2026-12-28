@@ -11,10 +11,10 @@ account liabilities:accounts-payable:sendgrid
 account liabilities:credit-cards:chase:ink-unlimited
 
 ; Revenue
+account revenue:credits-and-adjustments
+account revenue:dividends:SPAXX
 account revenue:martial-arts:commission
 account revenue:martial-arts:management-fee
-account revenue:dividends:SPAXX
-account revenue:credits-and-adjustments
 
 ; Expenses
 account expenses:backup:backblaze
@@ -24,11 +24,11 @@ account expenses:communication:sendgrid
 account expenses:communication:sendgrid:essentials
 account expenses:communication:sendgrid:marketing-campaigns
 account expenses:domains:namecheap
+account expenses:domains:namecheap:reversibleapi.com
 account expenses:domains:namecheap:scoped-commits.com
 account expenses:domains:namecheap:scoped-commits.org
 account expenses:domains:namecheap:scopedcommits.com
 account expenses:domains:namecheap:scopedcommits.org
-account expenses:domains:namecheap:reversibleapi.com
 account expenses:donations
 account expenses:donations:github:arp242
 account expenses:donations:github:neovim

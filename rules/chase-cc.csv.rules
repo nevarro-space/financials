@@ -20,5 +20,7 @@ if AUTOMATIC PAYMENT
 if Payment Thank You
     account2 equity:transfers
 
-if Statement Credit Adjustme
+if
+Statement Credit Adjustme
+PAYYOURSELFBACK CREDIT
     account2 revenue:credits-and-adjustments

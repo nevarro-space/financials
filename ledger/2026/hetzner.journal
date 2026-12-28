@@ -191,3 +191,9 @@
     expenses:hosting:hetzner               11.980 EUR  ; 2 CPX11 Cloud Server, 2 mo @ €5.9900
     expenses:taxes:sales:hetzner            2.130 EUR  ; 4.93%
     liabilities:accounts-payable:hetzner  -45.180 EUR
+
+2026-12-25 * Hetzner payment for invoice 081001431992
+    liabilities:accounts-payable:hetzner   45.180 EUR
+    equity:conversion                     -45.180 EUR
+    equity:conversion                       48.43 USD
+    liabilities:accounts-payable:hetzner   -48.43 USD

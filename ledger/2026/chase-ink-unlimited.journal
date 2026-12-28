@@ -341,3 +341,23 @@
 2026-12-04 * TWILIO SENDGRID
     liabilities:credit-cards:chase:ink-unlimited       -34.95 USD  ; date:2026-12-04
     liabilities:accounts-payable:sendgrid               34.95 USD
+
+2026-12-16 * PAYYOURSELFBACK CREDIT
+    liabilities:credit-cards:chase:ink-unlimited        47.78 USD  ; date:2026-12-16
+    revenue:credits-and-adjustments                    -47.78 USD
+
+2026-12-19 * GITHUB
+    liabilities:credit-cards:chase:ink-unlimited       -15.90 USD  ; date:2026-12-20
+    liabilities:accounts-payable:github                 15.90 USD
+
+2026-12-19 * BACKBLAZE INC
+    liabilities:credit-cards:chase:ink-unlimited        -1.15 USD  ; date:2026-12-20
+    expenses:backup:backblaze                            1.15 USD
+
+2026-12-25 * Hetzner Online GmbH
+    liabilities:credit-cards:chase:ink-unlimited       -48.43 USD  ; date:2026-12-27
+    liabilities:accounts-payable:hetzner                48.43 USD
+
+2026-12-27 * FOREIGN TRANSACTION FEE
+    liabilities:credit-cards:chase:ink-unlimited        -1.45 USD  ; date:2026-12-27
+    expenses:fees:foreign-transaction                    1.45 USD
