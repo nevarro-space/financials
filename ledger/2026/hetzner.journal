@@ -183,3 +183,11 @@
     equity:conversion                     -45.180 EUR
     equity:conversion                       49.61 USD
     liabilities:accounts-payable:hetzner   -49.61 USD
+
+2026-12-24 * Hetzner Invoice 081001431992  ; period 11/2026
+    expenses:hosting:hetzner                8.580 EUR  ; 1 Volume, 150 GB-mo @ €0.0572
+    expenses:hosting:hetzner               20.990 EUR  ; 1 CPX31 Cloud Server, 1 mo @ €20.9900
+    expenses:hosting:hetzner                1.500 EUR  ; 3 Primary IPv4, 3 mo @ €0.5000
+    expenses:hosting:hetzner               11.980 EUR  ; 2 CPX11 Cloud Server, 2 mo @ €5.9900
+    expenses:taxes:sales:hetzner            2.130 EUR  ; 4.93%
+    liabilities:accounts-payable:hetzner  -45.180 EUR
